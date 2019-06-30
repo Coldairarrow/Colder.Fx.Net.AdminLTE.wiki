@@ -554,7 +554,7 @@ Github欢迎星星:<https://github.com/Coldairarrow>
 
 博客园欢迎点赞：<https://www.cnblogs.com/coldairarrow/>
 
-QQ群1:373144077（已满）
+QQ群1（已满）
 QQ群2:579202910
 
 本人将会对这个快速开发框架不断完善与维护，希望能够帮助到各位
