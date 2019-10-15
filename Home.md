@@ -1,4 +1,4 @@
-# Colder快速开发框架文档(NET452+AdminLTE版)
+# Colder快速开发框架文档(NET461+AdminLTE版)
 
 # 目录
 - [简介](#简介)
@@ -59,7 +59,7 @@
 | **.NET版本** | **前端UI** | **地址** |
 |-|-|-|
 | Core2.2 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Core.AdminLTE> |
-| .NET4.52 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Net.AdminLTE> |
+| .NET4.61 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Net.AdminLTE> |
 | .NET4.52 |Easyui| <https://github.com/Coldairarrow/Coldairarrow.Fx.Net.Easyui.GitHub>|
 | Core2.1 | Easyui|<https://github.com/Coldairarrow/Coldairarrow.Fx.Core.Easyui.GitHub>|
 | .NET4.0 | Easyui|<https://github.com/Coldairarrow/Coldairarrow.Fx.Net40.Easyui.GitHub>|
@@ -74,7 +74,7 @@
 
 操作系统：Windows 10
 开发工具：Visual Studio 2017
-SDK：安装.NET4.52及以上
+SDK：安装.NET4.61及以上
 数据库：SQLServer2008 R2及以上
 
 ## 基础数据库构建：
