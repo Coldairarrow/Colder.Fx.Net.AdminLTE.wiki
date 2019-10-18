@@ -1,4 +1,4 @@
-# Colder快速开发框架文档(NET461+AdminLTE版)
+# Colder快速开发框架文档(NET472+AdminLTE版)
 
 # 目录
 - [简介](#简介)
@@ -59,7 +59,7 @@
 | **.NET版本** | **前端UI** | **地址** |
 |-|-|-|
 | Core2.2 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Core.AdminLTE> |
-| .NET4.61 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Net.AdminLTE> |
+| .NET4.72 | AdminLTE | <https://github.com/Coldairarrow/Colder.Fx.Net.AdminLTE> |
 | .NET4.52 |Easyui| <https://github.com/Coldairarrow/Coldairarrow.Fx.Net.Easyui.GitHub>|
 | Core2.1 | Easyui|<https://github.com/Coldairarrow/Coldairarrow.Fx.Core.Easyui.GitHub>|
 | .NET4.0 | Easyui|<https://github.com/Coldairarrow/Coldairarrow.Fx.Net40.Easyui.GitHub>|
