@@ -74,7 +74,7 @@
 
 操作系统：Windows 10
 开发工具：Visual Studio 2017
-SDK：安装.NET4.61及以上
+SDK：安装.NET4.72及以上
 数据库：SQLServer2008 R2及以上
 
 ## 基础数据库构建：
